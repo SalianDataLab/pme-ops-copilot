@@ -1,0 +1,38 @@
+# Environments
+venv-api/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Data artifacts
+data/*.xlsx
+data/*.csv
+data/*_dirty*.xlsx
+data/*_dirty*.csv
+
+# Internal docs and plans
+docs/
+PLAN.md
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# n8n exports
+*.json
